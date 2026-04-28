@@ -3,7 +3,7 @@ services:
     name: wmt-lab-test-backend
     runtime: node
     buildCommand: npm install
-    startCommand: npm start
+    startCommand: node index.js
     envVars:
       - key: MONGO_URI
         sync: false
