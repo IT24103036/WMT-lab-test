@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: wmt-lab-test-backend
+    plan: free
+    runtime: node
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && npm start
+    envVars:
+      - key: MONGO_URI
+        value: mongodb+srv://wmt_test:wmt1234@cluster0.pdv1ocp.mongodb.net/LabTest?retryWrites=true&w=majority
+      - key: PORT
+        value: 5000
